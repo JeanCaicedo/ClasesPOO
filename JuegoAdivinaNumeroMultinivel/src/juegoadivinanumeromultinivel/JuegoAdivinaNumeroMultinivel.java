@@ -27,7 +27,9 @@ public class JuegoAdivinaNumeroMultinivel {
                     nivel=new NivelFacil();
                     break;
             }
-            nivel.jugar();
+            if (opc != 4) {
+                nivel.jugar();
+            }
         }
     }
     

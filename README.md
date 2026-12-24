@@ -1,5 +1,7 @@
 # ClasesPOO
 
+> Repositorio archivado. Lo conservo como referencia de lo que practiqué; ya no lo mantengo.
+
 Ejercicios académicos de la asignatura de Programación Orientada a Objetos en Java, desarrollados en NetBeans.
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
